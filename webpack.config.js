@@ -16,7 +16,7 @@ const config = {
             {
                 test: /\.ts(x)?$/,
                 use: [
-                    'awesome-typescript-loader'
+                    'ts-loader'
                 ],
                 exclude: /node_modules/
             },
