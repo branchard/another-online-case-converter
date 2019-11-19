@@ -2,11 +2,10 @@
   "name": "another-online-case-converter",
   "version": "0.0.1",
   "description": "I didn't find any site to properly convert camelCase into SCREAMING_SNAKE_CASE, so I did mine.",
-  "main": "index.js",
   "scripts": {
-    "clean": "rm dist/bundle.js",
+    "dev": "webpack-dev-server --hot --mode development",
     "build": "webpack -p --mode production",
-    "start": "webpack-dev-server --hot --mode development"
+    "clean": "rm -rf dist"
   },
   "repository": {
     "type": "git",
@@ -46,5 +45,9 @@
     "react": "^16.11.0",
     "react-dom": "^16.11.0",
     "react-hot-loader": "^4.12.15"
+  },
+  "engines": {
+    "node": ">=12.13.0",
+    "npm": ">=6.12.0"
   }
 }
