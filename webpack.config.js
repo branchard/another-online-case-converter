@@ -51,14 +51,12 @@ const config = {
         }
     },
     devServer: {
-        contentBase: './dist',
+        port: 8080
     },
     devtool: 'source-map',
     plugins: [
         new HtmlWebpackPlugin({
-            template: require('html-webpack-template'),
-            inject: false,
-            appMountId: 'app',
+            template: './src/index.html'
         })
     ],
     optimization: {
