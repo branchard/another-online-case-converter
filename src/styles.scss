@@ -1,16 +1,10 @@
-////// Global variables
-////$family-sans-serif: null;
+// Libraries
+//// Bootstrap variables
+$primary: #667eea;
+$font-family-sans-serif: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-family-monospace: 'Source Code Pro', SFMono-Regular, Menlo, Consolas, monospace;
 
-//$primary: #0088a9;
-//$link: green;
-//
-//$dark: $grey-dark;
-////
-////// Component variables
-////$control-border-width: 2px;
-////$input-background-color: $beige-lighter;
-////$input-border-color: transparent;
-////$input-shadow: none;
+@import "~bootstrap/scss/bootstrap";
 
 // Global variables
 //// Colors
