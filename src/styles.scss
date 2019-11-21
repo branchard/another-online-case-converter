@@ -9,31 +9,33 @@ $font-family-monospace: 'Source Code Pro', SFMono-Regular, Menlo, Consolas, mono
 // Global variables
 //// Colors
 $brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+$accent: #667eea;
 $grey-dark: #131418;
 $grey-light: #1e1f26;
 $text-primary: #ffffff;
 $text-secondary: #868ca0;
 
-//// Generic classes
-.grey-dark {
-  background-color: $grey-dark;
-  color: $text-primary;
+//// Themes
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #3c4858;
+  --text-muted: #8492a6;
+  --input-bg: #ffffff;
+  --input-border: #e6e9f2;
+  --card-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
 }
 
-.grey-light {
-  background-color: $grey-light;
-  color: $text-primary;
-}
-
-html {
-  height: 100%;
-  overflow-y: auto;
-}
-
+// Layout
 body {
-  min-height: 100%;
-  background-color: $grey-dark;
-  color: $text-primary;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+.editor {
+  font-family: $font-family-monospace;
 }
 
 .container {
@@ -74,4 +76,33 @@ body {
 
 .tagline {
   opacity: 0.9;
+}
+
+.card-overlap {
+  margin-top: -80px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.editor.form-control {
+  min-height: 260px;
+  padding: 16px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--input-bg);
+  border: 2px solid var(--input-border);
+  border-radius: 6px;
+  resize: vertical;
+
+  &::placeholder {
+    color: var(--text-muted);
+  }
+
+  &:focus {
+    border-color: $accent;
+    box-shadow: 0 0 0 0.2rem rgba($accent, 0.2);
+  }
 }

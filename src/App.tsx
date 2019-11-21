@@ -8,8 +8,20 @@ interface Props {
 
 }
 
-export default class App extends React.Component<Props> {
+interface State {
+    text: string;
+}
+
+export default class App extends React.Component<Props, State> {
     private readonly gradient = Utils.getRandomGradient();
+
+    state: State = {
+        text: ''
+    };
+
+    private changeText = (text: string) => {
+        this.setState({text});
+    };
 
     render() {
         const style = {'--brand-gradient': this.gradient} as React.CSSProperties;
@@ -17,8 +29,13 @@ export default class App extends React.Component<Props> {
         return (
             <div className="app" style={style}>
                 <Header/>
-                <TextArea/>
-                <TextArea/>
+                <main className="container">
+                    <div className="card card-overlap">
+                        <div className="card-body p-4 p-md-5">
+                            <TextArea value={this.state.text} onChange={this.changeText}/>
+                        </div>
+                    </div>
+                </main>
             </div>
         );
     }
