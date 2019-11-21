@@ -106,3 +106,11 @@ code,
     box-shadow: 0 0 0 0.2rem rgba($accent, 0.2);
   }
 }
+
+.counter {
+  color: var(--text-muted);
+}
+
+.counter strong {
+  color: var(--text);
+}

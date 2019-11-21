@@ -2,6 +2,7 @@ import * as React from 'react';
 
 import Header from './components/Header';
 import TextArea from './components/TextArea';
+import Counter from './components/Counter';
 import Utils from './Utils';
 
 interface Props {
@@ -33,6 +34,7 @@ export default class App extends React.Component<Props, State> {
                     <div className="card card-overlap">
                         <div className="card-body p-4 p-md-5">
                             <TextArea value={this.state.text} onChange={this.changeText}/>
+                            <Counter text={this.state.text}/>
                         </div>
                     </div>
                 </main>
