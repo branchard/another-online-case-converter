@@ -8,6 +8,7 @@ $font-family-monospace: 'Source Code Pro', SFMono-Regular, Menlo, Consolas, mono
 
 // Global variables
 //// Colors
+$brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 $grey-dark: #131418;
 $grey-light: #1e1f26;
 $text-primary: #ffffff;
@@ -35,10 +36,42 @@ body {
   color: $text-primary;
 }
 
+.container {
+  max-width: 960px;
+}
+
 .header {
-  //background: linear-gradient(to top right, #524ad0 10%, #D099FA);
+  color: #fff;
+  background: $brand-gradient;
+  background: var(--brand-gradient, $brand-gradient);
+  padding: 40px 0 110px;
 
-  .content {
-
+  @include media-breakpoint-down(xs) {
+    padding: 30px 0 100px;
   }
+}
+
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: #fff;
+
+  &:hover {
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+.logo-mark {
+  display: inline-block;
+  background: #fff;
+  color: #764ba2;
+  border-radius: 8px;
+  padding: 2px 8px;
+  margin-right: 6px;
+}
+
+.tagline {
+  opacity: 0.9;
 }

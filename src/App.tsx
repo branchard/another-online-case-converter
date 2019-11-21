@@ -1,20 +1,25 @@
 import * as React from 'react';
 
+import Header from './components/Header';
 import TextArea from './components/TextArea';
-import Header from "./components/Header";
+import Utils from './Utils';
 
 interface Props {
 
 }
 
 export default class App extends React.Component<Props> {
+    private readonly gradient = Utils.getRandomGradient();
+
     render() {
+        const style = {'--brand-gradient': this.gradient} as React.CSSProperties;
+
         return (
-            <React.Fragment>
+            <div className="app" style={style}>
                 <Header/>
                 <TextArea/>
                 <TextArea/>
-            </React.Fragment>
-        )
+            </div>
+        );
     }
 }
