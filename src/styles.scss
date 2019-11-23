@@ -10,6 +10,7 @@ $font-family-monospace: 'Source Code Pro', SFMono-Regular, Menlo, Consolas, mono
 //// Colors
 $brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 $accent: #667eea;
+$danger-soft: #e53e3e;
 $grey-dark: #131418;
 $grey-light: #1e1f26;
 $text-primary: #ffffff;
@@ -25,6 +26,8 @@ $text-secondary: #868ca0;
   --input-border: #e6e9f2;
   --btn-bg: #f4f6fb;
   --btn-text: #4a5568;
+  --divider: #edf0f7;
+  --ghost-hover-bg: #fdeaea;
   --card-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
 }
 
@@ -126,6 +129,10 @@ code,
   color: var(--text-muted);
 }
 
+.actions {
+  border-top: 1px solid var(--divider);
+}
+
 // Buttons
 .btn {
   padding: 0.5rem 1.15rem;
@@ -154,5 +161,29 @@ code,
     background: $accent;
     transform: translateY(-1px);
     box-shadow: 0 4px 10px rgba($accent, 0.35);
+  }
+}
+
+.btn-primary {
+  &,
+  &:not(:disabled):not(.disabled):active {
+    background: $brand-gradient;
+    background: var(--brand-gradient, $brand-gradient);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  }
+}
+
+.btn-ghost {
+  color: var(--text-muted);
+  background: transparent;
+
+  &:hover {
+    color: $danger-soft;
+    background: var(--ghost-hover-bg);
   }
 }
