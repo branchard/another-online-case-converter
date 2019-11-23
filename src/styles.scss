@@ -23,6 +23,8 @@ $text-secondary: #868ca0;
   --text-muted: #8492a6;
   --input-bg: #ffffff;
   --input-border: #e6e9f2;
+  --btn-bg: #f4f6fb;
+  --btn-text: #4a5568;
   --card-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
 }
 
@@ -34,7 +36,8 @@ body {
 }
 
 code,
-.editor {
+.editor,
+.btn-code {
   font-family: $font-family-monospace;
 }
 
@@ -113,4 +116,43 @@ code,
 
 .counter strong {
   color: var(--text);
+}
+
+.group-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+}
+
+// Buttons
+.btn {
+  padding: 0.5rem 1.15rem;
+  font-size: 14px;
+  font-weight: 600;
+  border: 0;
+  transition: color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+
+  &:focus,
+  &.focus {
+    box-shadow: none;
+  }
+}
+
+.btn-code {
+  font-weight: 400;
+}
+
+.btn-light {
+  color: var(--btn-text);
+  background: var(--btn-bg);
+
+  &:hover,
+  &:not(:disabled):not(.disabled):active {
+    color: #fff;
+    background: $accent;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba($accent, 0.35);
+  }
 }
