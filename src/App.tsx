@@ -5,6 +5,7 @@ import TextArea from './components/TextArea';
 import Counter from './components/Counter';
 import CaseButtons from './components/CaseButtons';
 import Actions from './components/Actions';
+import Footer from './components/Footer';
 import { CaseName, converters } from './converters';
 import Utils from './Utils';
 
@@ -65,6 +66,7 @@ export default class App extends React.Component<Props, State> {
                         </div>
                     </div>
                 </main>
+                <Footer/>
             </div>
         );
     }
