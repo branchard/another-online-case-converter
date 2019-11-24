@@ -205,3 +205,14 @@ code,
     background: var(--ghost-hover-bg);
   }
 }
+
+.theme-toggle {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  white-space: nowrap;
+
+  &:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.28);
+  }
+}

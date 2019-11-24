@@ -6,6 +6,16 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>Another Online Case Converter - camelCase, snake_case, kebab-case &amp; more</title>
   <meta name="description" content="Convert text between camelCase, PascalCase, snake_case, SCREAMING_SNAKE_CASE, kebab-case and more. Made for developers.">
+  <script>
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
   <link href="https://fonts.googleapis.com/css?family=Montserrat:600,700|Open+Sans:400,600|Source+Code+Pro&display=swap" rel="stylesheet">
 </head>
 <body>
