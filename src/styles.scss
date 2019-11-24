@@ -11,13 +11,16 @@ $font-family-monospace: 'Source Code Pro', SFMono-Regular, Menlo, Consolas, mono
 $brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 $accent: #667eea;
 $danger-soft: #e53e3e;
+
+//// Dark theme colors
 $grey-dark: #131418;
 $grey-light: #1e1f26;
 $text-primary: #ffffff;
 $text-secondary: #868ca0;
 
 //// Themes
-:root {
+:root,
+[data-theme="light"] {
   --bg: #f4f6fb;
   --surface: #ffffff;
   --text: #3c4858;
@@ -29,6 +32,20 @@ $text-secondary: #868ca0;
   --divider: #edf0f7;
   --ghost-hover-bg: #fdeaea;
   --card-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+[data-theme="dark"] {
+  --bg: #{$grey-dark};
+  --surface: #{$grey-light};
+  --text: #{$text-primary};
+  --text-muted: #{$text-secondary};
+  --input-bg: #{$grey-dark};
+  --input-border: #2c2e38;
+  --btn-bg: #2a2c36;
+  --btn-text: #d6d9e3;
+  --divider: #2a2c35;
+  --ghost-hover-bg: rgba(229, 62, 62, 0.15);
+  --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.35), 0 5px 15px rgba(0, 0, 0, 0.25);
 }
 
 // Layout
