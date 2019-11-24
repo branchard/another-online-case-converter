@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { hot } from 'react-hot-loader/root';
 
 import Header from './components/Header';
 import TextArea from './components/TextArea';
@@ -19,7 +20,7 @@ interface State {
     theme: Theme;
 }
 
-export default class App extends React.Component<Props, State> {
+class App extends React.Component<Props, State> {
     private readonly gradient = Utils.getRandomGradient();
     private readonly textArea = React.createRef<HTMLTextAreaElement>();
     private stopWatchingSystemTheme?: () => void;
@@ -94,3 +95,5 @@ export default class App extends React.Component<Props, State> {
         );
     }
 }
+
+export default hot(App);
